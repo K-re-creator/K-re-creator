@@ -153,7 +153,7 @@ Project documentation and practical write-ups will be maintained alongside relev
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=k-re-creator&show_icons=true&hide_border=true&rank_icon=github)
+![Morgan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=k-re-creator&show_icons=true&hide_border=true&rank_icon=github)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=k-re-creator&layout=compact&hide_border=true)
 
